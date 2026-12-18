@@ -1,0 +1,21 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "simple_nn_utseus"
+dynamic = ["version"]
+description = "A NumPy neural network package for MNIST digit classification"
+readme = "README.md"
+requires-python = ">=3.9"
+authors = [{name = "Niu Shukang"}]
+dependencies = ["numpy>=1.23"]
+
+[project.optional-dependencies]
+dev = ["pytest>=7", "build>=1"]
+
+[tool.setuptools.dynamic]
+version = {attr = "simple_nn_utseus.__version__"}
+
+[tool.setuptools.packages.find]
+include = ["simple_nn_utseus*"]
