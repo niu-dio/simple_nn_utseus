@@ -14,6 +14,7 @@ python -m pip install -e ".[dev]"
 python -m pytest -q
 python -m build
 python examples/verify_installation.py
+python examples/import-examples.py
 ```
 
 The build creates a wheel and source distribution under `dist/`. GitHub Actions also builds both and checks the wheel in a clean environment.
